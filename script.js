@@ -1,10 +1,10 @@
 const hero = document.querySelector(".hero");
 
 const images = [
-    "images/backclassspeakls.jpg",
-    "images/inbetweenls.jpg",
-    "images/qawelsspeak.jpg",
-    "images/remospeakls.jpg"
+    "Images/backclassspeakls.jpg",
+    "Images/inbetweenls.jpg",
+    "Images/qawelsspeak.jpg",
+    "Images/remospeakls.jpg"
 ];
 
 let currentImage = 0;
